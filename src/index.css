@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Nexus Team Color System */
+    --background: 210 15% 96%;
+    --foreground: 204 100% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 204 100% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 204 100% 18%;
+
+    /* Navy Blue Primary */
+    --primary: 204 100% 18%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Medium Blue Secondary */
+    --secondary: 204 74% 27%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Yellow Accent */
+    --accent: 45 100% 52%;
+    --accent-foreground: 204 100% 18%;
+
+    /* Warning/Info Banner */
+    --warning: 48 100% 88%;
+    --warning-foreground: 204 100% 18%;
+
+    --muted: 210 15% 96%;
+    --muted-foreground: 204 20% 45%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 204 74% 27%;
+    --input: 204 74% 27%;
+    --ring: 45 100% 52%;
+
+    --radius: 0.75rem;
+    
+    /* Custom tokens */
+    --chat-bg: 0 0% 100%;
+    --chat-bubble: 210 15% 96%;
+    --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 204 100% 18%;
+    --foreground: 0 0% 100%;
+    --card: 204 74% 27%;
+    --card-foreground: 0 0% 100%;
+    --popover: 204 74% 27%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 45 100% 52%;
+    --primary-foreground: 204 100% 18%;
+    --secondary: 204 74% 27%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 45 100% 52%;
+    --accent-foreground: 204 100% 18%;
+    --muted: 204 50% 25%;
+    --muted-foreground: 210 15% 70%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 204 74% 35%;
+    --input: 204 74% 35%;
+    --ring: 45 100% 52%;
+    --chat-bg: 204 74% 27%;
+    --chat-bubble: 204 50% 25%;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .button-hover {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .button-hover:hover:not(:disabled) {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(8, 52, 90, 0.15);
+  }
+  
+  .button-hover:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
